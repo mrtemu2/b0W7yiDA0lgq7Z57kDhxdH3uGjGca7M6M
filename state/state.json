@@ -299,7 +299,6 @@
     "feed:monero-observer:https://monero.observer/monerodir/": "2026-11-07T06:31:41.131798+00:00",
     "feed:monero-observer:https://monero.observer/monerofriendly/": "2026-11-11T03:10:10.451907+00:00",
     "feed:monero-observer:https://monero.observer/moneroone/": "2026-11-04T02:40:44.399864+00:00",
-    "feed:monero-observer:https://monero.observer/monerotalk-50/": "2026-10-24T07:12:47.577566+00:00",
     "feed:monero-observer:https://monero.observer/morok/": "2026-11-15T07:56:31.576217+00:00",
     "feed:monero-observer:https://monero.observer/morse/": "2026-11-20T02:40:50.895944+00:00",
     "feed:monero-observer:https://monero.observer/nahuhh-releases-basicswap-bash-v0.19.1/": "2026-10-28T07:33:21.857465+00:00",
@@ -339,7 +338,6 @@
     "feed:monero-observer:https://monero.observer/thomasbuilds/": "2026-11-13T23:42:11.739778+00:00",
     "feed:monero-observer:https://monero.observer/thorchain-co-founder-jpthor-compromised/": "2026-12-04T07:49:19.327113+00:00",
     "feed:monero-observer:https://monero.observer/tobtoht-releases-feather-wallet-v2.9.1/": "2026-11-03T02:27:38.431599+00:00",
-    "feed:monero-observer:https://monero.observer/unsanctionedf-7/": "2026-10-24T07:12:47.691837+00:00",
     "feed:monero-observer:https://monero.observer/unstoppableswap-4/": "2026-10-29T02:56:34.884357+00:00",
     "feed:monero-observer:https://monero.observer/vaelmail/": "2026-11-05T03:42:40.100489+00:00",
     "feed:monero-observer:https://monero.observer/veilrack/": "2026-12-07T09:58:22.891659+00:00",
@@ -707,6 +705,6 @@
       ]
     }
   },
-  "last_run": "2026-12-07T23:46:40.710284+00:00",
-  "run_count": 349
+  "last_run": "2026-12-08T08:41:03.904951+00:00",
+  "run_count": 350
 }
