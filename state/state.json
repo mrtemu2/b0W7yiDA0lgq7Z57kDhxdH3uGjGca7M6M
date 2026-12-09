@@ -34,6 +34,7 @@
     "feed:mo-stories:https://monero.observer/chainalysis-customer-data-exposed-cybersecurity-incident/": "2026-11-01T08:04:33.624804+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-1-december-2026/": "2026-11-25T02:36:46.633647+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-10-november-2026/": "2026-11-04T02:40:44.961232+00:00",
+    "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-15-december-2026/": "2026-12-09T05:35:45.902243+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-17-november-2026/": "2026-11-11T03:10:11.672693+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-24-november-2026/": "2026-11-18T07:42:57.819437+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-3-november-2026/": "2026-10-28T07:33:25.749092+00:00",
@@ -233,6 +234,7 @@
     "feed:monero-observer:https://monero.observer/crypto-train/": "2026-11-16T06:52:03.077760+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-1-december-2026/": "2026-11-25T02:36:46.293445+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-10-november-2026/": "2026-11-04T02:40:44.573061+00:00",
+    "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-15-december-2026/": "2026-12-09T05:35:45.657709+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-17-november-2026/": "2026-11-11T03:10:10.890309+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-24-november-2026/": "2026-11-18T07:42:57.482766+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-3-november-2026/": "2026-10-28T07:33:22.080160+00:00",
@@ -298,9 +300,8 @@
     "feed:monero-observer:https://monero.observer/navidr-submits-ccs-proposal-monero-dev-work-3-months/": "2026-11-27T04:19:29.459279+00:00",
     "feed:monero-observer:https://monero.observer/nowi333/": "2026-11-25T02:36:46.332470+00:00",
     "feed:monero-observer:https://monero.observer/noxswap/": "2026-11-01T08:04:32.736551+00:00",
+    "feed:monero-observer:https://monero.observer/numismatics-cca/": "2026-12-09T05:35:45.618556+00:00",
     "feed:monero-observer:https://monero.observer/oblick/": "2026-11-26T03:13:47.586057+00:00",
-    "feed:monero-observer:https://monero.observer/obscurify/": "2026-10-25T01:33:14.010807+00:00",
-    "feed:monero-observer:https://monero.observer/one_paint8721/": "2026-10-25T01:33:14.037623+00:00",
     "feed:monero-observer:https://monero.observer/openbazaar/": "2026-12-02T09:31:03.925830+00:00",
     "feed:monero-observer:https://monero.observer/openforcrypto/": "2026-11-27T04:19:29.590299+00:00",
     "feed:monero-observer:https://monero.observer/orangefren-28/": "2026-11-18T07:42:57.563738+00:00",
@@ -417,6 +418,7 @@
       "https://monero.observer/monero-dev-activity-report-week-43-2025/"
     ],
     "mo-stories": [
+      "https://monero.observer/cuprate-meeting-scheduled-15-december-2026/",
       "https://monero.observer/monero-v0.18.5.5-fluorine-fermi-released/",
       "https://monero.observer/monero-tech-meeting-14-december-2026/",
       "https://monero.observer/tevador-publishes-draft-proposal-fully-post-quantum-monero-protocol/",
@@ -441,9 +443,7 @@
       "https://monero.observer/monero-research-lab-meeting-2-december-2026/",
       "https://monero.observer/cuprate-meeting-scheduled-1-december-2026/",
       "https://monero.observer/sneedlewoods-ccs-part-time-monero-dev-q4-2026-ready-funding/",
-      "https://monero.observer/xmrig-and-xmrig-proxy-v6.27.0-released/",
-      "https://monero.observer/monero-tech-meeting-30-november-2026/",
-      "https://monero.observer/mmgen-wallet-patches-two-critical-vulnerabilities-v17.0.1/"
+      "https://monero.observer/xmrig-and-xmrig-proxy-v6.27.0-released/"
     ],
     "monero-commits": [
       "tag:github.com,2008:Grit::Commit/41d83c889fb8389ed50eace9fcc8348e4295c14b",
@@ -468,6 +468,8 @@
       "tag:github.com,2008:Grit::Commit/981a46364f36f9f03549372adb41ec6dbbe15ad6"
     ],
     "monero-observer": [
+      "https://monero.observer/numismatics-cca/",
+      "https://monero.observer/cuprate-meeting-scheduled-15-december-2026/",
       "https://monero.observer/monero-v0.18.5.5-fluorine-fermi-released/",
       "https://monero.observer/monero-tech-meeting-14-december-2026/",
       "https://monero.observer/veilrack/",
@@ -515,9 +517,7 @@
       "https://monero.observer/nowi333/",
       "https://monero.observer/corner_couch/",
       "https://monero.observer/sneedlewoods-ccs-part-time-monero-dev-q4-2026-ready-funding/",
-      "https://monero.observer/xmrig-and-xmrig-proxy-v6.27.0-released/",
-      "https://monero.observer/monero-tech-meeting-30-november-2026/",
-      "https://monero.observer/mmgen-wallet-patches-two-critical-vulnerabilities-v17.0.1/"
+      "https://monero.observer/xmrig-and-xmrig-proxy-v6.27.0-released/"
     ],
     "monero-releases": [
       "tag:github.com,2008:Repository/19316619/v0.18.5.5",
@@ -697,6 +697,6 @@
       ]
     }
   },
-  "last_run": "2026-12-08T20:57:00.810852+00:00",
-  "run_count": 351
+  "last_run": "2026-12-09T05:35:48.112204+00:00",
+  "run_count": 352
 }
