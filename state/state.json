@@ -9,6 +9,7 @@
     "api:prs:29": "2026-12-04T07:49:21.240759+00:00",
     "api:prs:30": "2026-11-14T21:23:31.152832+00:00",
     "api:site-posts:0d409a123fcdb3f142699017fac869cc52b6467c": "2026-12-07T23:46:40.710121+00:00",
+    "api:site-posts:fe4e3fbe431fb95b9a84228b50fbdb55d1a12ae6": "2026-12-10T08:33:06.086289+00:00",
     "feed:getmonero-blog:https://www.getmonero.org/2026/12/07/monero-0.18.5.5-released": "2026-12-07T23:46:36.954630+00:00",
     "feed:getmonero-blog:https://www.getmonero.org/2026/12/07/monero-GUI-0.18.5.5-released": "2026-12-07T23:46:36.980911+00:00",
     "feed:mo-breaking:https://monero.observer/binance-suffers-largest-hack-crypto-history-to-cover-all-losses/": "2026-10-30T07:18:34.595600+00:00",
@@ -47,6 +48,7 @@
     "feed:mo-stories:https://monero.observer/haveno-v1.12.0-released-security-fixes-ui-improvements/": "2026-10-30T07:18:33.728299+00:00",
     "feed:mo-stories:https://monero.observer/haveno-v1.13.0-released-security-updates-bug-fixes-ui-improvements/": "2026-11-15T07:56:32.105304+00:00",
     "feed:mo-stories:https://monero.observer/haveno-v1.14.0-released-security-updates-bug-fixes-ui-improvements/": "2026-11-30T00:54:28.554659+00:00",
+    "feed:mo-stories:https://monero.observer/j-berman-acx-ccs-proposals-ready-funding/": "2026-12-10T08:33:00.790737+00:00",
     "feed:mo-stories:https://monero.observer/jeffro256-posts-november-2026-monero-dev-update/": "2026-12-03T11:59:57.237782+00:00",
     "feed:mo-stories:https://monero.observer/jpk68-ccs-full-time-monero-dev-work-3-months-fully-funded/": "2026-10-27T06:12:19.705391+00:00",
     "feed:mo-stories:https://monero.observer/jpk68-completes-ccs-monero-dev-work-full-time/": "2026-11-06T07:00:13.442204+00:00",
@@ -63,6 +65,7 @@
     "feed:mo-stories:https://monero.observer/monero-observer-blitz-october-2026/": "2026-11-02T02:26:39.492230+00:00",
     "feed:mo-stories:https://monero.observer/monero-project-enrolls-into-anthropic-oss-scanner-service/": "2026-11-07T06:31:41.759887+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-11-november-2026/": "2026-11-05T03:42:41.082953+00:00",
+    "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-16-december-2026/": "2026-12-10T08:33:00.914808+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-18-november-2026/": "2026-11-12T01:04:00.469971+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-2-december-2026/": "2026-11-26T03:13:48.589181+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-25-november-2026/": "2026-11-19T04:15:39.774655+00:00",
@@ -247,6 +250,7 @@
     "feed:monero-observer:https://monero.observer/haveno-v1.12.0-released-security-fixes-ui-improvements/": "2026-10-30T07:18:32.914814+00:00",
     "feed:monero-observer:https://monero.observer/haveno-v1.13.0-released-security-updates-bug-fixes-ui-improvements/": "2026-11-15T07:56:31.651951+00:00",
     "feed:monero-observer:https://monero.observer/haveno-v1.14.0-released-security-updates-bug-fixes-ui-improvements/": "2026-11-30T00:54:28.134072+00:00",
+    "feed:monero-observer:https://monero.observer/j-berman-acx-ccs-proposals-ready-funding/": "2026-12-10T08:33:00.238264+00:00",
     "feed:monero-observer:https://monero.observer/jealous_conflict6651/": "2026-11-02T02:24:57.160243+00:00",
     "feed:monero-observer:https://monero.observer/jeffro256-posts-november-2026-monero-dev-update/": "2026-12-03T11:59:56.391056+00:00",
     "feed:monero-observer:https://monero.observer/jpk68-ccs-full-time-monero-dev-work-3-months-fully-funded/": "2026-10-27T06:12:18.867333+00:00",
@@ -269,6 +273,7 @@
     "feed:monero-observer:https://monero.observer/monero-observer-blitz-october-2026/": "2026-11-02T02:24:07.107440+00:00",
     "feed:monero-observer:https://monero.observer/monero-project-enrolls-into-anthropic-oss-scanner-service/": "2026-11-07T06:31:40.978254+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-11-november-2026/": "2026-11-05T03:42:40.455499+00:00",
+    "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-16-december-2026/": "2026-12-10T08:33:00.359626+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-18-november-2026/": "2026-11-12T01:03:59.976873+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-2-december-2026/": "2026-11-26T03:13:47.373727+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-25-november-2026/": "2026-11-19T04:15:39.257878+00:00",
@@ -292,6 +297,7 @@
     "feed:monero-observer:https://monero.observer/nahuhh-releases-basicswap-bash-v0.19.1/": "2026-10-28T07:33:21.857465+00:00",
     "feed:monero-observer:https://monero.observer/nanashinick/": "2026-11-21T07:30:01.940749+00:00",
     "feed:monero-observer:https://monero.observer/navidr-submits-ccs-proposal-monero-dev-work-3-months/": "2026-11-27T04:19:29.459279+00:00",
+    "feed:monero-observer:https://monero.observer/noveraswap/": "2026-12-10T08:33:00.114546+00:00",
     "feed:monero-observer:https://monero.observer/nowi333/": "2026-11-25T02:36:46.332470+00:00",
     "feed:monero-observer:https://monero.observer/noxswap/": "2026-11-01T08:04:32.736551+00:00",
     "feed:monero-observer:https://monero.observer/numismatics-cca/": "2026-12-09T05:35:45.618556+00:00",
@@ -352,7 +358,7 @@
       "fcmp++ hf": "open",
       "release-v0.19": "open"
     },
-    "site_posts_sha": "0d409a123fcdb3f142699017fac869cc52b6467c"
+    "site_posts_sha": "fe4e3fbe431fb95b9a84228b50fbdb55d1a12ae6"
   },
   "feeds": {
     "getmonero-blog": [
@@ -412,6 +418,8 @@
       "https://monero.observer/monero-dev-activity-report-week-43-2025/"
     ],
     "mo-stories": [
+      "https://monero.observer/j-berman-acx-ccs-proposals-ready-funding/",
+      "https://monero.observer/monero-research-lab-meeting-16-december-2026/",
       "https://monero.observer/cuprate-meeting-scheduled-15-december-2026/",
       "https://monero.observer/monero-v0.18.5.5-fluorine-fermi-released/",
       "https://monero.observer/monero-tech-meeting-14-december-2026/",
@@ -435,9 +443,7 @@
       "https://monero.observer/kucoin-to-delist-monero-trading-pairs-30-november-2026/",
       "https://monero.observer/woodser-releases-monero-java-v0.8.66-monero-ts-v0.11.23-monero-cpp-v0.9.13/",
       "https://monero.observer/monero-research-lab-meeting-2-december-2026/",
-      "https://monero.observer/cuprate-meeting-scheduled-1-december-2026/",
-      "https://monero.observer/sneedlewoods-ccs-part-time-monero-dev-q4-2026-ready-funding/",
-      "https://monero.observer/xmrig-and-xmrig-proxy-v6.27.0-released/"
+      "https://monero.observer/cuprate-meeting-scheduled-1-december-2026/"
     ],
     "monero-commits": [
       "tag:github.com,2008:Grit::Commit/41d83c889fb8389ed50eace9fcc8348e4295c14b",
@@ -462,6 +468,9 @@
       "tag:github.com,2008:Grit::Commit/981a46364f36f9f03549372adb41ec6dbbe15ad6"
     ],
     "monero-observer": [
+      "https://monero.observer/noveraswap/",
+      "https://monero.observer/j-berman-acx-ccs-proposals-ready-funding/",
+      "https://monero.observer/monero-research-lab-meeting-16-december-2026/",
       "https://monero.observer/numismatics-cca/",
       "https://monero.observer/cuprate-meeting-scheduled-15-december-2026/",
       "https://monero.observer/monero-v0.18.5.5-fluorine-fermi-released/",
@@ -508,10 +517,7 @@
       "https://monero.observer/ghostsms/",
       "https://monero.observer/plowsof-23/",
       "https://monero.observer/cuprate-meeting-scheduled-1-december-2026/",
-      "https://monero.observer/nowi333/",
-      "https://monero.observer/corner_couch/",
-      "https://monero.observer/sneedlewoods-ccs-part-time-monero-dev-q4-2026-ready-funding/",
-      "https://monero.observer/xmrig-and-xmrig-proxy-v6.27.0-released/"
+      "https://monero.observer/nowi333/"
     ],
     "monero-releases": [
       "tag:github.com,2008:Repository/19316619/v0.18.5.5",
@@ -691,6 +697,6 @@
       ]
     }
   },
-  "last_run": "2026-12-09T19:25:02.241084+00:00",
-  "run_count": 353
+  "last_run": "2026-12-10T08:33:06.086471+00:00",
+  "run_count": 354
 }
