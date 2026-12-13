@@ -56,6 +56,7 @@
     "feed:mo-stories:https://monero.observer/monero-community-workgroup-meeting-12-december-2026/": "2026-11-29T10:12:51.807403+00:00",
     "feed:mo-stories:https://monero.observer/monero-community-workgroup-meeting-14-november-2026/": "2026-11-01T08:04:33.982397+00:00",
     "feed:mo-stories:https://monero.observer/monero-community-workgroup-meeting-28-november-2026/": "2026-11-15T07:56:32.188905+00:00",
+    "feed:mo-stories:https://monero.observer/monero-community-workgroup-meeting-9-january-2027/": "2026-12-13T14:59:04.852438+00:00",
     "feed:mo-stories:https://monero.observer/monero-observer-blitz-november-2026/": "2026-12-02T09:31:04.423790+00:00",
     "feed:mo-stories:https://monero.observer/monero-observer-blitz-october-2026/": "2026-11-02T02:26:39.492230+00:00",
     "feed:mo-stories:https://monero.observer/monero-project-enrolls-into-anthropic-oss-scanner-service/": "2026-11-07T06:31:41.759887+00:00",
@@ -64,7 +65,6 @@
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-18-november-2026/": "2026-11-12T01:04:00.469971+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-2-december-2026/": "2026-11-26T03:13:48.589181+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-25-november-2026/": "2026-11-19T04:15:39.774655+00:00",
-    "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-4-november-2026/": "2026-10-29T02:56:35.326590+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-9-december-2026/": "2026-12-03T11:59:57.267557+00:00",
     "feed:mo-stories:https://monero.observer/monero-talk-interview-cryptography-researcher-muhammed-esgin/": "2026-11-20T02:40:51.351487+00:00",
     "feed:mo-stories:https://monero.observer/monero-tech-meeting-14-december-2026/": "2026-12-07T23:46:37.352728+00:00",
@@ -213,7 +213,6 @@
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/fb347f784557437903457040fb89bafa127ff9a7": "2026-11-27T22:38:56.192793+00:00",
     "feed:monero-observer:https://monero.observer/1440000bytes-starts-work-hodl-hodl-like-xmr-p2p-exchange/": "2026-11-29T10:12:51.611701+00:00",
     "feed:monero-observer:https://monero.observer/4rkal-20/": "2026-11-23T02:35:43.966572+00:00",
-    "feed:monero-observer:https://monero.observer/anon-30/": "2026-10-29T02:56:34.960587+00:00",
     "feed:monero-observer:https://monero.observer/anon-31/": "2026-10-31T02:30:52.359729+00:00",
     "feed:monero-observer:https://monero.observer/anon-32/": "2026-11-04T02:40:44.221802+00:00",
     "feed:monero-observer:https://monero.observer/anon-33/": "2026-11-18T07:42:57.410093+00:00",
@@ -279,6 +278,7 @@
     "feed:monero-observer:https://monero.observer/monero-community-workgroup-meeting-12-december-2026/": "2026-11-29T10:12:51.669052+00:00",
     "feed:monero-observer:https://monero.observer/monero-community-workgroup-meeting-14-november-2026/": "2026-11-01T08:04:33.101492+00:00",
     "feed:monero-observer:https://monero.observer/monero-community-workgroup-meeting-28-november-2026/": "2026-11-15T07:56:31.721897+00:00",
+    "feed:monero-observer:https://monero.observer/monero-community-workgroup-meeting-9-january-2027/": "2026-12-13T14:59:03.431249+00:00",
     "feed:monero-observer:https://monero.observer/monero-observer-blitz-november-2026/": "2026-12-02T09:31:02.615678+00:00",
     "feed:monero-observer:https://monero.observer/monero-observer-blitz-october-2026/": "2026-11-02T02:24:07.107440+00:00",
     "feed:monero-observer:https://monero.observer/monero-project-enrolls-into-anthropic-oss-scanner-service/": "2026-11-07T06:31:40.978254+00:00",
@@ -287,7 +287,6 @@
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-18-november-2026/": "2026-11-12T01:03:59.976873+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-2-december-2026/": "2026-11-26T03:13:47.373727+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-25-november-2026/": "2026-11-19T04:15:39.257878+00:00",
-    "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-4-november-2026/": "2026-10-29T02:56:35.032728+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-9-december-2026/": "2026-12-03T11:59:56.469935+00:00",
     "feed:monero-observer:https://monero.observer/monero-talk-interview-cryptography-researcher-muhammed-esgin/": "2026-11-20T02:40:50.678426+00:00",
     "feed:monero-observer:https://monero.observer/monero-tech-meeting-14-december-2026/": "2026-12-07T23:46:37.149348+00:00",
@@ -314,6 +313,7 @@
     "feed:monero-observer:https://monero.observer/openforcrypto/": "2026-11-27T04:19:29.590299+00:00",
     "feed:monero-observer:https://monero.observer/orangefren-28/": "2026-11-18T07:42:57.563738+00:00",
     "feed:monero-observer:https://monero.observer/orangefren-29/": "2026-11-23T02:35:43.524252+00:00",
+    "feed:monero-observer:https://monero.observer/orangefren-30/": "2026-12-13T14:59:03.650546+00:00",
     "feed:monero-observer:https://monero.observer/plowsof-23/": "2026-11-26T03:13:48.006497+00:00",
     "feed:monero-observer:https://monero.observer/plowsof-posts-second-progress-report-7th-ccs-coordinator-term/": "2026-11-13T23:42:12.084355+00:00",
     "feed:monero-observer:https://monero.observer/rehrar-releases-stack-wallet-v2.7.5/": "2026-11-12T01:03:59.907370+00:00",
@@ -339,7 +339,6 @@
     "feed:monero-observer:https://monero.observer/thomasbuilds/": "2026-11-13T23:42:11.739778+00:00",
     "feed:monero-observer:https://monero.observer/thorchain-co-founder-jpthor-compromised/": "2026-12-04T07:49:19.327113+00:00",
     "feed:monero-observer:https://monero.observer/tobtoht-releases-feather-wallet-v2.9.1/": "2026-11-03T02:27:38.431599+00:00",
-    "feed:monero-observer:https://monero.observer/unstoppableswap-4/": "2026-10-29T02:56:34.884357+00:00",
     "feed:monero-observer:https://monero.observer/vaelmail/": "2026-11-05T03:42:40.100489+00:00",
     "feed:monero-observer:https://monero.observer/veilrack/": "2026-12-07T09:58:22.891659+00:00",
     "feed:monero-observer:https://monero.observer/veilswap/": "2026-11-12T01:03:59.753987+00:00",
@@ -426,6 +425,7 @@
       "https://monero.observer/monero-dev-activity-report-week-44-2025/"
     ],
     "mo-stories": [
+      "https://monero.observer/monero-community-workgroup-meeting-9-january-2027/",
       "https://monero.observer/vtnerd-ccs-proposal-full-time-monero-dev-work-q1-2027/",
       "https://monero.observer/biscuit-wallet-comeback-1984-hosting-outage-with-v1.3.0-release/",
       "https://monero.observer/cake-wallet-monero.com-v6.6.1-released/",
@@ -449,9 +449,7 @@
       "https://monero.observer/1440000bytes-starts-work-hodl-hodl-like-xmr-p2p-exchange/",
       "https://monero.observer/monero-community-workgroup-meeting-12-december-2026/",
       "https://monero.observer/xt-to-delist-xmr-usdt-spot-trading-pair-28-november-2026/",
-      "https://monero.observer/sneedlewoods-ccs-monero-dev-work-q4-2026-fully-funded/",
-      "https://monero.observer/navidr-submits-ccs-proposal-monero-dev-work-3-months/",
-      "https://monero.observer/cyphergoat-launches-swapview-charting-project-instant-exchange-market/"
+      "https://monero.observer/sneedlewoods-ccs-monero-dev-work-q4-2026-fully-funded/"
     ],
     "monero-commits": [
       "tag:github.com,2008:Grit::Commit/a1948d95ebcf6fb1c87320bcf4f439b3862a8c98",
@@ -476,6 +474,8 @@
       "tag:github.com,2008:Grit::Commit/41d83c889fb8389ed50eace9fcc8348e4295c14b"
     ],
     "monero-observer": [
+      "https://monero.observer/monero-community-workgroup-meeting-9-january-2027/",
+      "https://monero.observer/orangefren-30/",
       "https://monero.observer/anon-38/",
       "https://monero.observer/crypto-train-3/",
       "https://monero.observer/vtnerd-ccs-proposal-full-time-monero-dev-work-q1-2027/",
@@ -523,9 +523,7 @@
       "https://monero.observer/xt-to-delist-xmr-usdt-spot-trading-pair-28-november-2026/",
       "https://monero.observer/latelune/",
       "https://monero.observer/sneedlewoods-ccs-monero-dev-work-q4-2026-fully-funded/",
-      "https://monero.observer/rottenwheel-31/",
-      "https://monero.observer/navidr-submits-ccs-proposal-monero-dev-work-3-months/",
-      "https://monero.observer/cyphergoat-launches-swapview-charting-project-instant-exchange-market/"
+      "https://monero.observer/rottenwheel-31/"
     ],
     "monero-releases": [
       "tag:github.com,2008:Repository/19316619/v0.18.5.5",
@@ -705,6 +703,6 @@
       ]
     }
   },
-  "last_run": "2026-12-13T01:31:21.995979+00:00",
-  "run_count": 358
+  "last_run": "2026-12-13T14:59:08.949539+00:00",
+  "run_count": 359
 }
