@@ -474,6 +474,7 @@
       "tag:github.com,2008:Grit::Commit/41d83c889fb8389ed50eace9fcc8348e4295c14b"
     ],
     "monero-observer": [
+      "https://monero.observer/zecnero-2/",
       "https://monero.observer/monero-community-workgroup-meeting-9-january-2027/",
       "https://monero.observer/orangefren-30/",
       "https://monero.observer/anon-38/",
@@ -501,7 +502,6 @@
       "https://monero.observer/anon-37/",
       "https://monero.observer/xmrlist-2/",
       "https://monero.observer/jeffro256-posts-november-2026-monero-dev-update/",
-      "https://monero.observer/zecnero-2/",
       "https://monero.observer/xmrhop/",
       "https://monero.observer/monero-research-lab-meeting-9-december-2026/",
       "https://monero.observer/monero-observer-blitz-november-2026/",
@@ -703,6 +703,6 @@
       ]
     }
   },
-  "last_run": "2026-12-13T14:59:08.949539+00:00",
-  "run_count": 359
+  "last_run": "2026-12-14T05:37:08.450562+00:00",
+  "run_count": 360
 }
