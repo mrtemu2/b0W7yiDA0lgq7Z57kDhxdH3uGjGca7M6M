@@ -6,7 +6,7 @@
     "api:prs:26": "2026-12-02T09:31:07.283685+00:00",
     "api:prs:27": "2026-12-13T01:31:21.592600+00:00",
     "api:prs:28": "2026-12-03T11:59:59.463503+00:00",
-    "api:prs:29": "2026-12-04T07:49:21.240759+00:00",
+    "api:prs:29": "2026-12-16T07:59:22.615996+00:00",
     "api:prs:30": "2026-11-14T21:23:31.152832+00:00",
     "api:site-posts:0d409a123fcdb3f142699017fac869cc52b6467c": "2026-12-07T23:46:40.710121+00:00",
     "api:site-posts:fe4e3fbe431fb95b9a84228b50fbdb55d1a12ae6": "2026-12-10T08:33:06.086289+00:00",
@@ -33,6 +33,7 @@
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-10-november-2026/": "2026-11-04T02:40:44.961232+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-15-december-2026/": "2026-12-09T05:35:45.902243+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-17-november-2026/": "2026-11-11T03:10:11.672693+00:00",
+    "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-22-december-2026/": "2026-12-16T07:59:19.470019+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-24-november-2026/": "2026-11-18T07:42:57.819437+00:00",
     "feed:mo-stories:https://monero.observer/cuprate-meeting-scheduled-8-december-2026/": "2026-12-02T09:31:05.059869+00:00",
     "feed:mo-stories:https://monero.observer/cyphergoat-launches-swapview-charting-project-instant-exchange-market/": "2026-11-27T04:19:29.871758+00:00",
@@ -42,6 +43,7 @@
     "feed:mo-stories:https://monero.observer/haveno-v1.13.0-released-security-updates-bug-fixes-ui-improvements/": "2026-11-15T07:56:32.105304+00:00",
     "feed:mo-stories:https://monero.observer/haveno-v1.14.0-released-security-updates-bug-fixes-ui-improvements/": "2026-11-30T00:54:28.554659+00:00",
     "feed:mo-stories:https://monero.observer/j-berman-acx-ccs-proposals-ready-funding/": "2026-12-10T08:33:00.790737+00:00",
+    "feed:mo-stories:https://monero.observer/j-berman-ccs-fcmps-carrot-dev-work-fully-funded/": "2026-12-16T07:59:19.442243+00:00",
     "feed:mo-stories:https://monero.observer/jeffro256-posts-november-2026-monero-dev-update/": "2026-12-03T11:59:57.237782+00:00",
     "feed:mo-stories:https://monero.observer/jeffro256-submits-ccs-proposal-work-carrot-jamtis-383-bit-implementation-integration/": "2026-12-11T01:58:05.755380+00:00",
     "feed:mo-stories:https://monero.observer/jpk68-completes-ccs-monero-dev-work-full-time/": "2026-11-06T07:00:13.442204+00:00",
@@ -114,6 +116,7 @@
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/3ae9ded9ed081f5e56718aa69be9772e3dc6636a": "2026-11-17T00:31:06.078611+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/3b89aa3bbb9eb7451adc9f239bc7c2b2514f8c28": "2026-11-02T20:17:25.095428+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/3d8f288201795b1b3e7c36cfd705e8db25ed2a7a": "2026-11-02T20:17:24.466838+00:00",
+    "feed:monero-commits:tag:github.com,2008:Grit::Commit/3e0bbc0a20b6f423b5f2449059c1aaf1fe66a6de": "2026-12-16T07:59:15.521016+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/3e900cfad23814b86d2c9759b674a063d644ea49": "2026-12-13T01:31:14.196876+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/3f408c58db015b414101ce06582eca5f69026787": "2026-11-02T20:17:24.885888+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/4027bd9ea954f182e678c4c4bce289f9b6459a31": "2026-11-25T20:42:37.265006+00:00",
@@ -161,8 +164,10 @@
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/9aeb95176f51fddf38d956bf21fc9d6c6a8b2c3a": "2026-11-07T13:29:31.377932+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/9cdd2814d6c9116b1e4ee92b762eca2d350d1f7d": "2026-12-02T09:31:01.491543+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/9d2c4a02eaff0cae6e1dc1225f86d247962bc732": "2026-11-24T18:14:15.157243+00:00",
+    "feed:monero-commits:tag:github.com,2008:Grit::Commit/9f13dce08f384548ccf7ef2a3533cf0f1a7cdd8d": "2026-12-16T07:59:15.495736+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a1948d95ebcf6fb1c87320bcf4f439b3862a8c98": "2026-12-13T01:31:13.987783+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a1e250160a0c7c7c1da58b1b3fd224372632a3be": "2026-11-02T20:17:24.249667+00:00",
+    "feed:monero-commits:tag:github.com,2008:Grit::Commit/a3fc0a480b3f08c2dd52923ce6858b885b2ed55c": "2026-12-16T07:59:15.444361+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a525729493067ee9e7fb2b9336e9539ffc6dd01e": "2026-11-09T20:39:25.385196+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a5b46abca3710b9c0402d67e85c0f8b8125887ea": "2026-11-07T13:29:31.074231+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a5cb8299b4089f847dbfcef5f4948d6a436fdf91": "2026-12-14T23:25:38.712490+00:00",
@@ -183,6 +188,7 @@
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/bc325c9e3e484f7250a29d7ca108972251529e79": "2026-11-25T20:42:37.305191+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/bcaaec16f72e71e0786b11f3639ebc12e6832b40": "2026-11-10T02:59:05.682924+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/be4e0bf7c5301ccd35d259c0c465327ee836c9c4": "2026-11-25T20:42:37.188580+00:00",
+    "feed:monero-commits:tag:github.com,2008:Grit::Commit/c2915aa5cdc2abed8cf1b57b44fcea5c4c5a6533": "2026-12-16T07:59:15.469721+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/c45b5b8112f7f276f3f1161ce44ae7d07ddf2d42": "2026-12-11T01:58:03.329138+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/c4a1491b24272c7cafb1d11d0dd2c978937eced3": "2026-11-17T00:31:05.683516+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/c5f0c9a350ef317c8f64a25da74d2527bd720894": "2026-11-25T20:42:37.226485+00:00",
@@ -242,6 +248,7 @@
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-10-november-2026/": "2026-11-04T02:40:44.573061+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-15-december-2026/": "2026-12-09T05:35:45.657709+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-17-november-2026/": "2026-11-11T03:10:10.890309+00:00",
+    "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-22-december-2026/": "2026-12-16T07:59:18.208910+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-24-november-2026/": "2026-11-18T07:42:57.482766+00:00",
     "feed:monero-observer:https://monero.observer/cuprate-meeting-scheduled-8-december-2026/": "2026-12-02T09:31:03.704011+00:00",
     "feed:monero-observer:https://monero.observer/cyphergoat-launches-swapview-charting-project-instant-exchange-market/": "2026-11-27T04:19:29.498528+00:00",
@@ -258,9 +265,11 @@
     "feed:monero-observer:https://monero.observer/haveno-v1.13.0-released-security-updates-bug-fixes-ui-improvements/": "2026-11-15T07:56:31.651951+00:00",
     "feed:monero-observer:https://monero.observer/haveno-v1.14.0-released-security-updates-bug-fixes-ui-improvements/": "2026-11-30T00:54:28.134072+00:00",
     "feed:monero-observer:https://monero.observer/j-berman-acx-ccs-proposals-ready-funding/": "2026-12-10T08:33:00.238264+00:00",
+    "feed:monero-observer:https://monero.observer/j-berman-ccs-fcmps-carrot-dev-work-fully-funded/": "2026-12-16T07:59:18.181840+00:00",
     "feed:monero-observer:https://monero.observer/jealous_conflict6651/": "2026-11-02T02:24:57.160243+00:00",
     "feed:monero-observer:https://monero.observer/jeffro256-posts-november-2026-monero-dev-update/": "2026-12-03T11:59:56.391056+00:00",
     "feed:monero-observer:https://monero.observer/jeffro256-submits-ccs-proposal-work-carrot-jamtis-383-bit-implementation-integration/": "2026-12-11T01:58:04.908042+00:00",
+    "feed:monero-observer:https://monero.observer/johnfoss69-6/": "2026-12-16T07:59:16.514330+00:00",
     "feed:monero-observer:https://monero.observer/jpk68-completes-ccs-monero-dev-work-full-time/": "2026-11-06T07:00:12.043695+00:00",
     "feed:monero-observer:https://monero.observer/k1vpn/": "2026-11-30T00:54:28.035614+00:00",
     "feed:monero-observer:https://monero.observer/kucoin-to-delist-monero-trading-pairs-30-november-2026/": "2026-11-27T04:19:29.537533+00:00",
@@ -332,6 +341,7 @@
     "feed:monero-observer:https://monero.observer/swimming-cake-2892-4/": "2026-11-16T06:52:05.415838+00:00",
     "feed:monero-observer:https://monero.observer/syntheticbird-cuprate-ccs-fully-funded/": "2026-11-21T07:30:01.675081+00:00",
     "feed:monero-observer:https://monero.observer/syntheticswap/": "2026-12-02T09:31:03.277444+00:00",
+    "feed:monero-observer:https://monero.observer/tevador-9/": "2026-12-16T07:59:16.488213+00:00",
     "feed:monero-observer:https://monero.observer/tevador-publishes-draft-proposal-fully-post-quantum-monero-protocol/": "2026-12-06T02:49:37.191684+00:00",
     "feed:monero-observer:https://monero.observer/thomasbuilds/": "2026-11-13T23:42:11.739778+00:00",
     "feed:monero-observer:https://monero.observer/thorchain-co-founder-jpthor-compromised/": "2026-12-04T07:49:19.327113+00:00",
@@ -357,7 +367,7 @@
     "feed:monero-tags:tag:github.com,2008:Repository/19316619/v0.18.5.5": "2026-12-04T07:49:18.156274+00:00"
   },
   "api": {
-    "fcmp_prs": 27,
+    "fcmp_prs": 29,
     "milestones": {
       "fcmp++ hf": "open",
       "release-v0.19": "open"
@@ -421,6 +431,8 @@
       "https://monero.observer/monero-dev-activity-report-week-44-2025/"
     ],
     "mo-stories": [
+      "https://monero.observer/j-berman-ccs-fcmps-carrot-dev-work-fully-funded/",
+      "https://monero.observer/cuprate-meeting-scheduled-22-december-2026/",
       "https://monero.observer/monero-tech-meeting-21-december-2026/",
       "https://monero.observer/monero-community-workgroup-meeting-9-january-2027/",
       "https://monero.observer/vtnerd-ccs-proposal-full-time-monero-dev-work-q1-2027/",
@@ -443,12 +455,14 @@
       "https://monero.observer/cuprate-meeting-scheduled-8-december-2026/",
       "https://monero.observer/monero-tech-meeting-7-december-2026/",
       "https://monero.observer/haveno-v1.14.0-released-security-updates-bug-fixes-ui-improvements/",
-      "https://monero.observer/1440000bytes-starts-work-hodl-hodl-like-xmr-p2p-exchange/",
-      "https://monero.observer/monero-community-workgroup-meeting-12-december-2026/",
-      "https://monero.observer/xt-to-delist-xmr-usdt-spot-trading-pair-28-november-2026/"
+      "https://monero.observer/1440000bytes-starts-work-hodl-hodl-like-xmr-p2p-exchange/"
     ],
     "monero-commits": [
+      "tag:github.com,2008:Grit::Commit/a3fc0a480b3f08c2dd52923ce6858b885b2ed55c",
+      "tag:github.com,2008:Grit::Commit/c2915aa5cdc2abed8cf1b57b44fcea5c4c5a6533",
+      "tag:github.com,2008:Grit::Commit/9f13dce08f384548ccf7ef2a3533cf0f1a7cdd8d",
       "tag:github.com,2008:Grit::Commit/73ed00b4c236d89eea88992d84e4eba86cdc0744",
+      "tag:github.com,2008:Grit::Commit/3e0bbc0a20b6f423b5f2449059c1aaf1fe66a6de",
       "tag:github.com,2008:Grit::Commit/b69101f81d0d0babbc5c9a2c677f7ed980e92d54",
       "tag:github.com,2008:Grit::Commit/0a97a3761b0eca4363c857dcc22b40a194919206",
       "tag:github.com,2008:Grit::Commit/a5cb8299b4089f847dbfcef5f4948d6a436fdf91",
@@ -463,13 +477,13 @@
       "tag:github.com,2008:Grit::Commit/4fcce9fd2adb46a5a8f81e8bc76afdc24ae37004",
       "tag:github.com,2008:Grit::Commit/841d58030ecdcfcadf88c3955006a42b1fad22b2",
       "tag:github.com,2008:Grit::Commit/a9c339138789c20ebdbb9e1b9315d92ffe8facde",
-      "tag:github.com,2008:Grit::Commit/47d982004af3a18b5bf968ff88cdb46012602619",
-      "tag:github.com,2008:Grit::Commit/d8218a70fbbd9285477bb7b891d304e744d54efc",
-      "tag:github.com,2008:Grit::Commit/e392a944e55d5cc2e1c876bc10f2c442bc7ffcf8",
-      "tag:github.com,2008:Grit::Commit/b1f147d209ae33e09f9e0e4924a7ea1047d2a6b7",
-      "tag:github.com,2008:Grit::Commit/24915a0312d8fe7825ea95a3991de82524052be0"
+      "tag:github.com,2008:Grit::Commit/47d982004af3a18b5bf968ff88cdb46012602619"
     ],
     "monero-observer": [
+      "https://monero.observer/tevador-9/",
+      "https://monero.observer/johnfoss69-6/",
+      "https://monero.observer/j-berman-ccs-fcmps-carrot-dev-work-fully-funded/",
+      "https://monero.observer/cuprate-meeting-scheduled-22-december-2026/",
       "https://monero.observer/sgp-3/",
       "https://monero.observer/monero-tech-meeting-21-december-2026/",
       "https://monero.observer/zecnero-2/",
@@ -515,11 +529,7 @@
       "https://monero.observer/shh/",
       "https://monero.observer/k1vpn/",
       "https://monero.observer/1440000bytes-starts-work-hodl-hodl-like-xmr-p2p-exchange/",
-      "https://monero.observer/anon-36/",
-      "https://monero.observer/monero-community-workgroup-meeting-12-december-2026/",
-      "https://monero.observer/basicswapdex/",
-      "https://monero.observer/xt-to-delist-xmr-usdt-spot-trading-pair-28-november-2026/",
-      "https://monero.observer/latelune/"
+      "https://monero.observer/anon-36/"
     ],
     "monero-releases": [
       "tag:github.com,2008:Repository/19316619/v0.18.5.5",
@@ -699,6 +709,6 @@
       ]
     }
   },
-  "last_run": "2026-12-15T17:00:26.679144+00:00",
-  "run_count": 362
+  "last_run": "2026-12-16T07:59:22.920649+00:00",
+  "run_count": 363
 }
