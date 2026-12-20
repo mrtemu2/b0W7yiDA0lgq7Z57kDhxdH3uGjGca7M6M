@@ -50,6 +50,7 @@
     "feed:mo-stories:https://monero.observer/monero-community-workgroup-meeting-28-november-2026/": "2026-11-15T07:56:32.188905+00:00",
     "feed:mo-stories:https://monero.observer/monero-community-workgroup-meeting-9-january-2027/": "2026-12-13T14:59:04.852438+00:00",
     "feed:mo-stories:https://monero.observer/monero-observer-blitz-november-2026/": "2026-12-02T09:31:04.423790+00:00",
+    "feed:mo-stories:https://monero.observer/monero-observer-upgrade-2027/": "2026-12-20T23:25:10.358151+00:00",
     "feed:mo-stories:https://monero.observer/monero-project-enrolls-into-anthropic-oss-scanner-service/": "2026-11-07T06:31:41.759887+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-16-december-2026/": "2026-12-10T08:33:00.914808+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-18-november-2026/": "2026-11-12T01:04:00.469971+00:00",
@@ -281,6 +282,7 @@
     "feed:monero-observer:https://monero.observer/monero-community-workgroup-meeting-28-november-2026/": "2026-11-15T07:56:31.721897+00:00",
     "feed:monero-observer:https://monero.observer/monero-community-workgroup-meeting-9-january-2027/": "2026-12-13T14:59:03.431249+00:00",
     "feed:monero-observer:https://monero.observer/monero-observer-blitz-november-2026/": "2026-12-02T09:31:02.615678+00:00",
+    "feed:monero-observer:https://monero.observer/monero-observer-upgrade-2027/": "2026-12-20T23:25:08.771210+00:00",
     "feed:monero-observer:https://monero.observer/monero-project-enrolls-into-anthropic-oss-scanner-service/": "2026-11-07T06:31:40.978254+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-16-december-2026/": "2026-12-10T08:33:00.359626+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-18-november-2026/": "2026-11-12T01:03:59.976873+00:00",
@@ -423,6 +425,7 @@
       "https://monero.observer/monero-dev-activity-report-week-44-2025/"
     ],
     "mo-stories": [
+      "https://monero.observer/monero-observer-upgrade-2027/",
       "https://monero.observer/monero-research-lab-meeting-23-december-2026/",
       "https://monero.observer/j-berman-ccs-fcmps-carrot-dev-work-fully-funded/",
       "https://monero.observer/cuprate-meeting-scheduled-22-december-2026/",
@@ -470,6 +473,7 @@
       "tag:github.com,2008:Grit::Commit/29f0e0cab46119859f63e03a4e5396dffbd4f074"
     ],
     "monero-observer": [
+      "https://monero.observer/monero-observer-upgrade-2027/",
       "https://monero.observer/arsenespeculoos/",
       "https://monero.observer/monerotalks/",
       "https://monero.observer/sunchakr-30/",
@@ -518,8 +522,7 @@
       "https://monero.observer/syntheticswap/",
       "https://monero.observer/monerica/",
       "https://monero.observer/cuprate-meeting-scheduled-8-december-2026/",
-      "https://monero.observer/openbazaar/",
-      "https://monero.observer/edge-7/"
+      "https://monero.observer/openbazaar/"
     ],
     "monero-releases": [
       "tag:github.com,2008:Repository/19316619/v0.18.5.5",
@@ -699,6 +702,6 @@
       ]
     }
   },
-  "last_run": "2026-12-20T19:58:28.447431+00:00",
-  "run_count": 384
+  "last_run": "2026-12-20T23:25:15.783085+00:00",
+  "run_count": 385
 }
