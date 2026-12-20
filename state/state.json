@@ -233,6 +233,7 @@
     "feed:monero-observer:https://monero.observer/anon-37/": "2026-12-04T07:49:19.368353+00:00",
     "feed:monero-observer:https://monero.observer/anon-38/": "2026-12-12T09:26:02.546902+00:00",
     "feed:monero-observer:https://monero.observer/anonli/": "2026-11-12T01:03:59.832834+00:00",
+    "feed:monero-observer:https://monero.observer/arsenespeculoos/": "2026-12-20T00:10:30.307425+00:00",
     "feed:monero-observer:https://monero.observer/atsamd21-releases-haveno-android-app-v1.0.11/": "2026-11-11T03:10:10.213708+00:00",
     "feed:monero-observer:https://monero.observer/basicswapdex/": "2026-11-29T10:12:51.696806+00:00",
     "feed:monero-observer:https://monero.observer/biscuit-wallet-comeback-1984-hosting-outage-with-v1.3.0-release/": "2026-12-12T09:26:03.180686+00:00",
@@ -451,8 +452,7 @@
       "https://monero.observer/monero-observer-blitz-november-2026/",
       "https://monero.observer/selsta-full-time-monero-dev-ccs-proposal-december-2026-february-2027/",
       "https://monero.observer/xmr-freefall-after-disastrous-november-close-below-400/",
-      "https://monero.observer/cuprate-meeting-scheduled-8-december-2026/",
-      "https://monero.observer/monero-tech-meeting-7-december-2026/"
+      "https://monero.observer/cuprate-meeting-scheduled-8-december-2026/"
     ],
     "monero-commits": [
       "tag:github.com,2008:Grit::Commit/ac5ef17c0a7e0a857e8ee3a575487d5108469190",
@@ -477,6 +477,7 @@
       "tag:github.com,2008:Grit::Commit/29f0e0cab46119859f63e03a4e5396dffbd4f074"
     ],
     "monero-observer": [
+      "https://monero.observer/arsenespeculoos/",
       "https://monero.observer/monerotalks/",
       "https://monero.observer/sunchakr-30/",
       "https://monero.observer/monerovia/",
@@ -525,8 +526,7 @@
       "https://monero.observer/monerica/",
       "https://monero.observer/cuprate-meeting-scheduled-8-december-2026/",
       "https://monero.observer/openbazaar/",
-      "https://monero.observer/edge-7/",
-      "https://monero.observer/monero-tech-meeting-7-december-2026/"
+      "https://monero.observer/edge-7/"
     ],
     "monero-releases": [
       "tag:github.com,2008:Repository/19316619/v0.18.5.5",
@@ -706,6 +706,6 @@
       ]
     }
   },
-  "last_run": "2026-12-19T21:45:39.763509+00:00",
-  "run_count": 379
+  "last_run": "2026-12-20T00:10:33.477693+00:00",
+  "run_count": 380
 }
