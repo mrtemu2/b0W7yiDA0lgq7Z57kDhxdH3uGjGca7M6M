@@ -50,7 +50,6 @@
     "feed:mo-stories:https://monero.observer/monero-community-workgroup-meeting-9-january-2027/": "2026-12-13T14:59:04.852438+00:00",
     "feed:mo-stories:https://monero.observer/monero-observer-blitz-november-2026/": "2026-12-02T09:31:04.423790+00:00",
     "feed:mo-stories:https://monero.observer/monero-observer-upgrade-2027/": "2026-12-20T23:25:10.358151+00:00",
-    "feed:mo-stories:https://monero.observer/monero-project-enrolls-into-anthropic-oss-scanner-service/": "2026-11-07T06:31:41.759887+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-16-december-2026/": "2026-12-10T08:33:00.914808+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-18-november-2026/": "2026-11-12T01:04:00.469971+00:00",
     "feed:mo-stories:https://monero.observer/monero-research-lab-meeting-2-december-2026/": "2026-11-26T03:13:48.589181+00:00",
@@ -285,7 +284,6 @@
     "feed:monero-observer:https://monero.observer/monero-community-workgroup-meeting-9-january-2027/": "2026-12-13T14:59:03.431249+00:00",
     "feed:monero-observer:https://monero.observer/monero-observer-blitz-november-2026/": "2026-12-02T09:31:02.615678+00:00",
     "feed:monero-observer:https://monero.observer/monero-observer-upgrade-2027/": "2026-12-20T23:25:08.771210+00:00",
-    "feed:monero-observer:https://monero.observer/monero-project-enrolls-into-anthropic-oss-scanner-service/": "2026-11-07T06:31:40.978254+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-16-december-2026/": "2026-12-10T08:33:00.359626+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-18-november-2026/": "2026-11-12T01:03:59.976873+00:00",
     "feed:monero-observer:https://monero.observer/monero-research-lab-meeting-2-december-2026/": "2026-11-26T03:13:47.373727+00:00",
@@ -301,7 +299,6 @@
     "feed:monero-observer:https://monero.observer/monero-tech-meeting-7-december-2026/": "2026-12-01T11:42:49.422328+00:00",
     "feed:monero-observer:https://monero.observer/monero-v0.18.5.5-fluorine-fermi-released/": "2026-12-07T23:46:37.122600+00:00",
     "feed:monero-observer:https://monero.observer/monero-v0.18.5.5-fluorine-fermi-tagged/": "2026-12-04T07:49:19.287807+00:00",
-    "feed:monero-observer:https://monero.observer/monerodir/": "2026-11-07T06:31:41.131798+00:00",
     "feed:monero-observer:https://monero.observer/monerofriendly/": "2026-11-11T03:10:10.451907+00:00",
     "feed:monero-observer:https://monero.observer/monerotalks/": "2026-12-19T02:21:10.007959+00:00",
     "feed:monero-observer:https://monero.observer/monerovia/": "2026-12-18T08:29:22.243363+00:00",
@@ -701,6 +698,6 @@
       ]
     }
   },
-  "last_run": "2026-12-22T01:50:28.587159+00:00",
-  "run_count": 389
+  "last_run": "2026-12-22T08:03:18.626544+00:00",
+  "run_count": 390
 }
