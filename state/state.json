@@ -1,6 +1,5 @@
 {
   "alerted": {
-    "api:prs:23": "2026-11-07T13:29:34.514909+00:00",
     "api:prs:24": "2026-11-08T07:32:07.297046+00:00",
     "api:prs:25": "2026-11-18T23:10:12.171737+00:00",
     "api:prs:26": "2026-12-02T09:31:07.283685+00:00",
@@ -81,7 +80,6 @@
     "feed:mo-stories:https://monero.observer/xmr-summer-rally-cut-short-by-worst-weekly-close-since-january-2026/": "2026-11-16T06:52:06.082519+00:00",
     "feed:mo-stories:https://monero.observer/xmrig-and-xmrig-proxy-v6.27.0-released/": "2026-11-23T22:44:47.990804+00:00",
     "feed:mo-stories:https://monero.observer/xt-to-delist-xmr-usdt-spot-trading-pair-28-november-2026/": "2026-11-28T04:19:55.020298+00:00",
-    "feed:monero-commits:tag:github.com,2008:Grit::Commit/0120dda4d58fa6a7e6c822894fc1d7f4c48f445e": "2026-11-07T13:29:30.860816+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/02cbc1b3d0780cc903e3d02a87dc030902b3ed75": "2026-11-24T18:14:15.240311+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/0383c014bd141a8792e1534df9619f452d0dccaf": "2026-12-18T19:51:18.331289+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/046e926d338dff676bf35a7f8e6d62e85d9b28fe": "2026-11-09T20:39:25.203641+00:00",
@@ -115,7 +113,6 @@
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/42229681396cdbdaee169bd1ebb2ad5e04fac8bf": "2026-11-09T20:39:25.910348+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/435a7c68ca875c62838cd95451e03f536d8372a7": "2026-12-16T18:52:31.730778+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/449bb0baf33170e121927e0776d81306312666e9": "2026-12-13T01:31:14.516236+00:00",
-    "feed:monero-commits:tag:github.com,2008:Grit::Commit/45073a9bfcc7e4ce7765eb1f818946c654d63d27": "2026-11-07T13:29:31.181239+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/46d789f84b6ccc366573a6200c54ccf704914397": "2026-12-04T07:49:18.384863+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/470586e41c935db10d1f98277b562671d3eb2e7b": "2026-12-18T19:51:18.106398+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/4ab1a6732f2ace409ed7ed5f5de15c884b2cf176": "2026-11-18T23:10:06.382698+00:00",
@@ -124,7 +121,6 @@
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/513b4f1ac80f354b7d41b58474cf7dc7530af644": "2026-11-30T22:57:24.795260+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/552034f91b4554c7a7acc843846873a7b1cb37c3": "2026-11-13T18:14:44.059685+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/55bb8997190e38130093bb15d8d3262890e654fe": "2026-12-21T19:32:28.464048+00:00",
-    "feed:monero-commits:tag:github.com,2008:Grit::Commit/57231be6b400c7ca349380f0f5c06e2c9eab1436": "2026-11-07T13:29:30.976783+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/58865ec0b461280d7d899bd8837285d30afde608": "2026-12-17T14:28:54.341081+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/59bf5a09aa3e9d9d8697808f578a468f9f46a268": "2026-12-11T01:58:03.503289+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/60e18e0e422aa5237b5b9a2ffd824632d4415db2": "2026-11-24T18:14:15.183659+00:00",
@@ -159,7 +155,6 @@
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/974157a360d33ab7a56399adab375f9e5119f57b": "2026-12-13T01:31:14.092409+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/981a46364f36f9f03549372adb41ec6dbbe15ad6": "2026-12-03T11:59:54.211649+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/9ad03efdd752710e4db7b77db02f558a2d4b54e5": "2026-12-11T01:58:03.676707+00:00",
-    "feed:monero-commits:tag:github.com,2008:Grit::Commit/9aeb95176f51fddf38d956bf21fc9d6c6a8b2c3a": "2026-11-07T13:29:31.377932+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/9cdd2814d6c9116b1e4ee92b762eca2d350d1f7d": "2026-12-02T09:31:01.491543+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/9d2c4a02eaff0cae6e1dc1225f86d247962bc732": "2026-11-24T18:14:15.157243+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/9f13dce08f384548ccf7ef2a3533cf0f1a7cdd8d": "2026-12-16T07:59:15.495736+00:00",
@@ -167,15 +162,11 @@
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a1948d95ebcf6fb1c87320bcf4f439b3862a8c98": "2026-12-13T01:31:13.987783+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a3fc0a480b3f08c2dd52923ce6858b885b2ed55c": "2026-12-16T07:59:15.444361+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a525729493067ee9e7fb2b9336e9539ffc6dd01e": "2026-11-09T20:39:25.385196+00:00",
-    "feed:monero-commits:tag:github.com,2008:Grit::Commit/a5b46abca3710b9c0402d67e85c0f8b8125887ea": "2026-11-07T13:29:31.074231+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/a5cb8299b4089f847dbfcef5f4948d6a436fdf91": "2026-12-14T23:25:38.712490+00:00",
-    "feed:monero-commits:tag:github.com,2008:Grit::Commit/a9be0008e084ab85de39c76ed48b4a1a20e8812a": "2026-11-07T13:29:31.582061+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/aa69ffd53b9ea41b068a96640cea0215256b877f": "2026-12-13T01:31:14.306496+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/ac5ef17c0a7e0a857e8ee3a575487d5108469190": "2026-12-18T19:51:17.889905+00:00",
-    "feed:monero-commits:tag:github.com,2008:Grit::Commit/acf5b91197c91bccc2f7af43f40899489c7f6094": "2026-11-07T13:29:31.478428+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/ad81f26772cf934ea89e642124405a63651314fb": "2026-11-17T00:31:05.362218+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/afb18b450fc1505f8e376afe9f609228323a4249": "2026-12-16T18:52:31.703484+00:00",
-    "feed:monero-commits:tag:github.com,2008:Grit::Commit/b0b5c42c3cb84bbfe34fab62831a8beb10e25ec1": "2026-11-07T13:29:31.279204+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/b1f147d209ae33e09f9e0e4924a7ea1047d2a6b7": "2026-12-11T01:58:02.978757+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/b5402182ac69ff0c16ffef139b4d030e599e44bd": "2026-11-17T00:31:05.982345+00:00",
     "feed:monero-commits:tag:github.com,2008:Grit::Commit/b5c9886c477af619331cc1b76c093a6486a228fd": "2026-11-25T20:42:37.150427+00:00",
@@ -698,6 +689,6 @@
       ]
     }
   },
-  "last_run": "2026-12-22T08:03:18.626544+00:00",
-  "run_count": 390
+  "last_run": "2026-12-22T15:48:34.790810+00:00",
+  "run_count": 391
 }
