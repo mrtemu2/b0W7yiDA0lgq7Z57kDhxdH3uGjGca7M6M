@@ -48,6 +48,7 @@
     "feed:mo-stories:https://monero.observer/monero-tech-meeting-14-december-2026/": "2026-12-07T23:46:37.352728+00:00",
     "feed:mo-stories:https://monero.observer/monero-tech-meeting-21-december-2026/": "2026-12-15T17:00:23.410976+00:00",
     "feed:mo-stories:https://monero.observer/monero-tech-meeting-30-november-2026/": "2026-11-23T22:44:48.103451+00:00",
+    "feed:mo-stories:https://monero.observer/monero-tech-meeting-4-january-2027/": "2027-01-02T01:37:16.969317+00:00",
     "feed:mo-stories:https://monero.observer/monero-tech-meeting-7-december-2026/": "2026-12-01T11:42:49.581067+00:00",
     "feed:mo-stories:https://monero.observer/monero-v0.18.5.5-fluorine-fermi-released/": "2026-12-07T23:46:37.325510+00:00",
     "feed:mo-stories:https://monero.observer/monero-v0.18.5.5-fluorine-fermi-tagged/": "2026-12-04T07:49:19.542288+00:00",
@@ -57,6 +58,7 @@
     "feed:mo-stories:https://monero.observer/sneedlewoods-ccs-part-time-monero-dev-q4-2026-ready-funding/": "2026-11-23T22:44:47.891974+00:00",
     "feed:mo-stories:https://monero.observer/syntheticbird-cuprate-ccs-fully-funded/": "2026-11-21T07:30:02.684355+00:00",
     "feed:mo-stories:https://monero.observer/tevador-publishes-draft-proposal-fully-post-quantum-monero-protocol/": "2026-12-06T02:49:37.347728+00:00",
+    "feed:mo-stories:https://monero.observer/thomasbuilds-ccs-proposal-monero-dev-work-q1-2027/": "2027-01-02T01:37:16.893069+00:00",
     "feed:mo-stories:https://monero.observer/thorchain-co-founder-jpthor-compromised/": "2026-12-04T07:49:19.580876+00:00",
     "feed:mo-stories:https://monero.observer/vtnerd-ccs-proposal-full-time-monero-dev-work-q1-2027/": "2026-12-12T09:26:04.568034+00:00",
     "feed:mo-stories:https://monero.observer/woodser-releases-haveno-ts-v0.0.47/": "2026-11-23T02:35:44.755848+00:00",
@@ -229,8 +231,11 @@
     "feed:monero-observer:https://monero.observer/biscuit-wallet-comeback-1984-hosting-outage-with-v1.3.0-release/": "2026-12-12T09:26:03.180686+00:00",
     "feed:monero-observer:https://monero.observer/buttglass/": "2026-12-11T01:58:05.256099+00:00",
     "feed:monero-observer:https://monero.observer/cake-wallet-monero.com-v6.6.1-released/": "2026-12-12T09:26:03.397759+00:00",
+    "feed:monero-observer:https://monero.observer/community/business/bearly-now-accepts-monero-one-year-pro/": "2027-01-02T01:37:15.943607+00:00",
     "feed:monero-observer:https://monero.observer/community/business/monerovia-wall-every-square-tells-a-story/": "2026-12-31T23:44:33.491934+00:00",
     "feed:monero-observer:https://monero.observer/community/business/nativexmr-monero-only-casino-open-23-december-2026/": "2026-12-31T23:44:32.879736+00:00",
+    "feed:monero-observer:https://monero.observer/community/readers/50-xmr-and-kucoin/": "2027-01-02T01:37:15.802387+00:00",
+    "feed:monero-observer:https://monero.observer/community/readers/help-abolfazl-receive-life-changing-surgery/": "2027-01-02T01:37:15.726218+00:00",
     "feed:monero-observer:https://monero.observer/community/readers/monerotalks-privacy-first-monero-forum/": "2026-12-31T23:44:33.286684+00:00",
     "feed:monero-observer:https://monero.observer/community/readers/should-ai-agents-be-free-to-earn-xmr/": "2026-12-31T23:44:29.747741+00:00",
     "feed:monero-observer:https://monero.observer/community/readers/veylorah-cpu-mined-privacy-chain-fcmps-live-on-mainnet/": "2026-12-31T23:44:32.674715+00:00",
@@ -278,6 +283,7 @@
     "feed:monero-observer:https://monero.observer/monero-tech-meeting-14-december-2026/": "2026-12-07T23:46:37.149348+00:00",
     "feed:monero-observer:https://monero.observer/monero-tech-meeting-21-december-2026/": "2026-12-15T17:00:22.589209+00:00",
     "feed:monero-observer:https://monero.observer/monero-tech-meeting-30-november-2026/": "2026-11-23T22:44:47.527474+00:00",
+    "feed:monero-observer:https://monero.observer/monero-tech-meeting-4-january-2027/": "2027-01-02T01:37:15.873530+00:00",
     "feed:monero-observer:https://monero.observer/monero-tech-meeting-7-december-2026/": "2026-12-01T11:42:49.422328+00:00",
     "feed:monero-observer:https://monero.observer/monero-v0.18.5.5-fluorine-fermi-released/": "2026-12-07T23:46:37.122600+00:00",
     "feed:monero-observer:https://monero.observer/monero-v0.18.5.5-fluorine-fermi-tagged/": "2026-12-04T07:49:19.287807+00:00",
@@ -308,6 +314,7 @@
     "feed:monero-observer:https://monero.observer/syntheticswap/": "2026-12-02T09:31:03.277444+00:00",
     "feed:monero-observer:https://monero.observer/tevador-9/": "2026-12-16T07:59:16.488213+00:00",
     "feed:monero-observer:https://monero.observer/tevador-publishes-draft-proposal-fully-post-quantum-monero-protocol/": "2026-12-06T02:49:37.191684+00:00",
+    "feed:monero-observer:https://monero.observer/thomasbuilds-ccs-proposal-monero-dev-work-q1-2027/": "2027-01-02T01:37:15.641544+00:00",
     "feed:monero-observer:https://monero.observer/thorchain-co-founder-jpthor-compromised/": "2026-12-04T07:49:19.327113+00:00",
     "feed:monero-observer:https://monero.observer/veilrack/": "2026-12-07T09:58:22.891659+00:00",
     "feed:monero-observer:https://monero.observer/vtnerd-ccs-proposal-full-time-monero-dev-work-q1-2027/": "2026-12-12T09:26:02.963740+00:00",
@@ -387,6 +394,8 @@
       "https://monero.observer/monero-dev-activity-report-week-44-2025/"
     ],
     "mo-stories": [
+      "https://monero.observer/thomasbuilds-ccs-proposal-monero-dev-work-q1-2027/",
+      "https://monero.observer/monero-tech-meeting-4-january-2027/",
       "https://monero.observer/monero-observer-upgrade-completed/",
       "https://monero.observer/monero-observer-upgrade-2027/",
       "https://monero.observer/monero-research-lab-meeting-23-december-2026/",
@@ -410,8 +419,7 @@
       "https://monero.observer/monero-research-lab-meeting-9-december-2026/",
       "https://monero.observer/monero-observer-blitz-november-2026/",
       "https://monero.observer/selsta-full-time-monero-dev-ccs-proposal-december-2026-february-2027/",
-      "https://monero.observer/xmr-freefall-after-disastrous-november-close-below-400/",
-      "https://monero.observer/cuprate-meeting-scheduled-8-december-2026/"
+      "https://monero.observer/xmr-freefall-after-disastrous-november-close-below-400/"
     ],
     "monero-commits": [
       "tag:github.com,2008:Grit::Commit/a9f6afe1de960868c6ca5c0bd256b63d8ab7a1ff",
@@ -436,6 +444,11 @@
       "tag:github.com,2008:Grit::Commit/dc48eeecd043e345c07b5b962a2db59d4e2a28c1"
     ],
     "monero-observer": [
+      "https://monero.observer/thomasbuilds-ccs-proposal-monero-dev-work-q1-2027/",
+      "https://monero.observer/community/readers/help-abolfazl-receive-life-changing-surgery/",
+      "https://monero.observer/community/readers/50-xmr-and-kucoin/",
+      "https://monero.observer/monero-tech-meeting-4-january-2027/",
+      "https://monero.observer/community/business/bearly-now-accepts-monero-one-year-pro/",
       "https://monero.observer/monero-observer-upgrade-completed/",
       "https://monero.observer/community/readers/should-ai-agents-be-free-to-earn-xmr/",
       "https://monero.observer/community/readers/what-monero-swaps-cost/",
@@ -480,12 +493,7 @@
       "https://monero.observer/monero-v0.18.5.5-fluorine-fermi-released/",
       "https://monero.observer/monero-tech-meeting-14-december-2026/",
       "https://monero.observer/veilrack/",
-      "https://monero.observer/mmgen-py-2/",
-      "https://monero.observer/tevador-publishes-draft-proposal-fully-post-quantum-monero-protocol/",
-      "https://monero.observer/crypto-train-2/",
-      "https://monero.observer/monero-v0.18.5.5-fluorine-fermi-tagged/",
-      "https://monero.observer/thorchain-co-founder-jpthor-compromised/",
-      "https://monero.observer/community/psa/critical-linux-kernel-netfilter-vulnerability/"
+      "https://monero.observer/mmgen-py-2/"
     ],
     "monero-releases": [
       "tag:github.com,2008:Repository/19316619/v0.18.5.5",
@@ -665,6 +673,6 @@
       ]
     }
   },
-  "last_run": "2027-01-01T20:34:23.632670+00:00",
-  "run_count": 431
+  "last_run": "2027-01-02T01:37:21.444951+00:00",
+  "run_count": 432
 }
